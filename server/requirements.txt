@@ -7,8 +7,4 @@ httpx
 pypdf
 python-multipart
 tenacity
-<<<<<<< HEAD
 google-genai>=1.0.0
-=======
-google-generativeai>=0.8.0
->>>>>>> 0988b648569e281b4061203d722983fd17ca8658
