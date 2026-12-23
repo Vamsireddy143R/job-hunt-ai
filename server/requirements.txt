@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic-ai
+python-dotenv
+openai
+httpx
+pypdf
+python-multipart
+tenacity
+google-genai>=1.0.0
